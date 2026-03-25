@@ -1,0 +1,17 @@
+{
+  "tasks": [
+    {
+      "title": "sdfsfsf",
+      "completed": false,
+      "category": "work",
+      "id": "lBf1vMEGyR4"
+    },
+    {
+      "title": "sfsdfs",
+      "completed": true,
+      "category": "personal",
+      "id": "TgM71qvKfnw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
